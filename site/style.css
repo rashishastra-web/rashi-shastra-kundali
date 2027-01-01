@@ -65,3 +65,9 @@ footer{max-width:1060px;margin:64px auto 0;padding:22px 20px 44px;border-top:1px
  .split{display:grid;grid-template-columns:520px 1fr;gap:56px;align-items:center}.trio{grid-template-columns:repeat(3,1fr);gap:40px}
  #planets{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}section{padding-top:88px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.shop{padding-top:22px}.shop h1{margin:18px 0 8px}.shop a:not(.go),.small a{color:var(--gold)}.note{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:16px}
+#shop{list-style:none;padding:0;margin:28px 0 34px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+#shop li{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(18,14,31,.72)}
+#shop svg{width:132px;height:132px;margin:0 auto 12px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(255,160,50,.8))}#shop .f{fill:rgba(255,122,28,.45)}
+#shop h2{font-size:24px;margin-bottom:4px}#shop .use{color:var(--dim);margin:6px 0 14px}#shop .go{margin-top:auto;font-size:18px}
+.shoplink{max-width:360px}
