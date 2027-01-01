@@ -78,3 +78,6 @@ footer{max-width:1060px;margin:64px auto 0;padding:22px 20px 44px;border-top:1px
 .shopgo{grid-column:1/-1;min-height:50px;border:2px solid var(--gold);border-radius:12px;color:var(--gold);background:rgba(4,3,10,.72);font-size:19px}
 @media(min-width:901px){#back:not([hidden])~#sky #shoptop{left:6vw}#shoptop{top:22px;right:5vw;min-height:54px;padding:0 26px;border-radius:28px;font-size:21px}}
 .tiny{font-size:12px;margin:6px 0 0;color:var(--dim,#b3abc4)}
+.gift{font-size:17px;font-weight:600;margin-top:4px}.gift a{display:inline-block;padding:6px 0}.shoplink.shopgo{margin-top:12px}
+.wall{display:grid;gap:24px;justify-items:center;text-align:center}.wall>div{width:100%;max-width:440px}.wall img{width:min(56vw,300px);height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 0 44px rgba(255,160,50,.25)}.wall .small{text-align:center}.wall .shopgo{color:var(--gold);margin-top:18px}.wall .lead{font-size:22px;margin:0 auto 14px}
+@media(min-width:901px){.wall{grid-template-columns:auto 1fr;align-items:center;gap:72px;padding-top:48px}}
