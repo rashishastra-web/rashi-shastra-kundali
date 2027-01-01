@@ -14,8 +14,8 @@ ZONES, LOCK = available_timezones(), threading.Lock()
 HERE = Path(__file__).parent
 # every file that visitors or GitHub may see; nothing else in this folder is ever sent
 PUBLIC = ["server.py", "kundali.py", "requirements.txt", "render.yaml", "README.md", "LICENSE"] + [f"site/{f}" for f in (
-    "index.html", "shop.html", "privacy.html", "style.css", "app.js", "sky.js", "places.json", "vendor/three.js", "vendor/three-LICENSE.txt", "vendor/Baloo2.ttf", "vendor/Baloo2-OFL.txt")]
-TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript; charset=utf-8", ".json": "application/json", ".ttf": "font/ttf", ".txt": "text/plain; charset=utf-8", ".zip": "application/zip"}
+    "index.html", "shop.html", "wallpaper.html", "guru-mantra-wallpaper.jpg", "privacy.html", "style.css", "app.js", "sky.js", "places.json", "vendor/three.js", "vendor/three-LICENSE.txt", "vendor/Baloo2.ttf", "vendor/Baloo2-OFL.txt")]
+TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript; charset=utf-8", ".json": "application/json", ".ttf": "font/ttf", ".txt": "text/plain; charset=utf-8", ".jpg": "image/jpeg", ".zip": "application/zip"}
 
 
 def no_time(date, tz, lat, lon, now):
